@@ -1,0 +1,27 @@
+# API keys and secrets
+.env
+.env.local
+*.env
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Database
+data/
+*.db
+*.sqlite
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# ElizaOS
+pglite/
+.eliza/
